@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/mmama-birthday/static/css/main.75b83f45.css",
+    "main.js": "/mmama-birthday/static/js/main.82b295b5.js",
+    "static/js/453.03f5f152.chunk.js": "/mmama-birthday/static/js/453.03f5f152.chunk.js",
+    "static/media/mmama1.jpg": "/mmama-birthday/static/media/mmama1.daae6736bfeb9c10cfa9.jpg",
+    "index.html": "/mmama-birthday/index.html",
+    "main.75b83f45.css.map": "/mmama-birthday/static/css/main.75b83f45.css.map",
+    "main.82b295b5.js.map": "/mmama-birthday/static/js/main.82b295b5.js.map",
+    "453.03f5f152.chunk.js.map": "/mmama-birthday/static/js/453.03f5f152.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.75b83f45.css",
+    "static/js/main.82b295b5.js"
+  ]
+}
